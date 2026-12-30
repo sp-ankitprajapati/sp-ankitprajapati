@@ -2,8 +2,6 @@
 
 M.Tech student at **IIT Hyderabad** (graduating July 2027; B.Tech in IT) who builds, evaluates and ships AI systems for real workflows: LLM agents with verified citations, RAG, MCP servers, computer vision and parallel computing.
 
-**Looking for:** AI/ML, applied AI / forward deployed engineering and data roles. Internships in 2027 and full-time roles from July 2027. Open to relocation.
-
 ### Projects
 
 | Project | What it does | Stack |
